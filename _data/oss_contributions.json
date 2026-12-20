@@ -1,9 +1,9 @@
 {
   "username": "Terwox",
-  "generatedAt": "2026-11-15T16:23:07.893971443Z",
+  "generatedAt": "2026-12-20T15:16:02.267586605Z",
   "summary": {
     "totalProjects": 5,
-    "totalPRsMerged": 5
+    "totalPRsMerged": 6
   },
   "contributions": [
     {
@@ -32,9 +32,9 @@
       "repoName": "logseq",
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "repoURL": "https://github.com/logseq/logseq",
-      "prsMerged": 1,
+      "prsMerged": 2,
       "firstContribution": "2026-08-26T09:51:33Z",
-      "lastContribution": "2026-08-26T09:51:33Z"
+      "lastContribution": "2026-12-15T00:56:18Z"
     },
     {
       "repo": "bourquep/mysa2mqtt",
